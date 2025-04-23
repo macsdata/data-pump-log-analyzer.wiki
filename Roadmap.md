@@ -11,6 +11,7 @@ Roadmap Items:
 - [ ] Support for additional languages
 - [ ] Json output format 
 - [ ] Charts / Dashboard Style HTML Report
+- [ ] Cumulative analysis and output for multiple logfiles 
 
 *The items are listed in no specific order and do not reflect the sequence in which they will be worked on or implemented.*
 
